@@ -1,0 +1,351 @@
+/* CSS Document */
+
+img{
+	border:none;
+}
+
+a:link{
+	color: #0066CC;
+	text-decoration: none;
+}
+a:visited{
+	color: #990000;
+	text-decoration: none;
+}
+a:hover,active{
+	color: #FF0000;
+	text-decoration: underline;
+}
+
+body{
+	background:#a6d8f7 url(/images/main_bg.jpg) repeat-x 0px 0px;
+	text-align:center;
+}
+
+/* -- 頭部LOGO選單 --*/
+#main{
+	width:950px;
+	margin:0px auto;
+	padding:0px;
+	text-align:left;
+}
+#header{
+	width:950px;
+	height:96px;
+	background:url(/images/header_bg.jpg) no-repeat 0px 0px;
+	margin:0px;
+	padding:0px;
+	position:relative;
+}
+
+#header .logo{
+	background:url(/images/header_logo.jpg) no-repeat 0px 0px;
+	width:415px;
+	height:96px;
+	margin:0px;
+	padding:0px;
+	display:block;
+	text-indent:-1000em;
+	cursor:pointer;
+	float:left;
+}
+
+#header .header-menu{
+	width:535px;
+	height:96px;
+	margin:0px;
+	padding:0px;
+	font-family:Arial, Helvetica, sans-serif, MingLiU;
+	font-size:0.8125em;
+	color:#514f4f;
+	text-decoration:none;
+	line-height:27px;
+	float:right;
+}
+#header .header-menu ul{
+	margin:10px 0px 0px 266px;
+	margin:12px 0px 0px 266px\0;
+	+margin:11px 0px 0px 278px;
+	_margin:11px 0px 0px 276px;
+	padding:0px;
+}
+/*#header .header-menu ul span.headerAccesskey{
+	margin:0px;
+	padding:0px;
+	float:left;
+}
+
+#header .header-menu ul span.headerAccesskey a:link,#header .header-menu ul span.headerAccesskey a:visited{
+	color:#88a7da;
+	text-decoration:none;
+}*/
+
+#header .header-menu ul li{
+	display:block;
+	padding-right:10px;
+	float:left;
+}
+
+#header .header-menu ul li a:link,#header .header-menu ul li a:visited{
+	color:#514f4f;
+	text-decoration:none;
+}
+
+#header .header-menu ul li a:hover,#header .header-menu ul li a:active{
+	color:#fc6500;
+	text-decoration:none;
+}
+#header .header-menu ul li .system{ 
+	background-image:url(/images/icon_system.gif);
+	background-repeat:no-repeat;
+	background-position:0 4px;
+	+background-position:0 1px;
+	padding-left:15px;}
+#header .header-menu ul li .sitemap{
+	background-image:url(/images/icon_sitemap.gif);
+	background-repeat:no-repeat;
+	background-position:0 4px;;
+	+background-position:0 1px;
+	padding-left:15px;}
+#header .header-menu ul li .manual{
+	background-image:url(/images/icon_manual.gif);
+	background-repeat:no-repeat;
+	background-position:0 4px;
+	+background-position:0 1px;
+	padding-left:15px;}
+
+/* -- 主選單 -- */
+#main-menu{
+	width:950px;
+	height:37px;
+	background:url(/images/menu_bg.jpg) no-repeat 0px 0px;
+	margin:0px;
+	padding:0px;
+	position:relative;
+}
+
+#main-menu .nav {
+	width:100%;
+	line-height:37px;
+	list-style-image:none;
+	list-style-position:outside;
+	list-style-type:none;
+	padding:0px 0px 0px 25px;
+	margin:0px;
+}
+#main-menu .nav li{
+	margin:0px;
+	padding:0px;
+	display:block;
+	float:left;
+}
+#main-menu .nav li a{
+	padding:0 13px;
+	color:#FFF;
+	text-decoration:none;
+	display:block;
+	
+}
+#main-menu .nav li a:hover{
+	background:url(/images/menu_over.jpg) repeat-x 0 0;
+}
+
+/*#main-menu .nav .Accesskey{
+	width:10px;
+	height:15px;
+	padding-top:5px;
+	color:#FFF;
+	text-decoration:none;
+	float:left;
+}
+#main-menu .nav .Accesskey a:link,#main-menu .nav .Accesskey a:visited{
+	width:10px;
+	height:15px;
+	padding-top:5px;
+	color:#8474b3;
+	text-decoration:none;
+	float:left;
+}*/
+
+/* -- 中間全部範圍 -- */
+#Law-Container{
+	width:950px;
+	background:#fff url(/images/container_bg.jpg) no-repeat left top;
+	margin:0px;
+	padding:10px 0px 10px 0px;
+}
+
+/* -- 瀏覽路徑及人數 -- */
+#main #Law-Container #Location{
+	width:100%;
+	height:30px;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:0.75em;
+	color:#7d7d7d;
+	line-height:28px;
+}
+#main #Law-Container #Location #path{
+	background:url(/images/icon_path.gif) no-repeat 0px 8px;
+	margin:0px 4px 0px 37px;
+	_margin:0px 4px 0px 19px;
+	text-indent:1.5em;
+	float:left;
+}
+#main #Law-Container #Location #no{
+	background:url(/images/icon_people.gif) no-repeat 0px 2px;
+	margin:0px 37px 0px 4px;
+	_margin:0px 19px 0px 4px;
+	text-indent:1.8em;
+	float:right;
+}
+#main #Law-Container #Location a{
+	color:#7d7d7d;
+	text-decoration:none;
+}
+#main #Law-Container #Location a:hover{
+	color:#7d7d7d;
+	text-decoration:underline;
+}
+
+/* -- 中間內容 -- */
+#main #Law-Container #Law-Content {
+	width:950px;
+	background:url(/images/content_bg.jpg) no-repeat 0px 0px;
+	margin:0px;
+	padding:0px;
+}
+/*#main #Law-Container #Law-Content  .Accesskey{
+	margin:0px;
+	padding:0px;
+	font-family:Arial, Helvetica, sans-serif, MingLiU;
+	font-size:0.8125em;
+	color:#009;
+	text-decoration:none;
+	float:left;
+}
+#main #Law-Container #Law-Content  .Accesskey a:link,#main #Law-Container #Law-Content  .Accesskey a:visited{
+	margin:0px;
+	padding:0px;
+	font-family:Arial, Helvetica, sans-serif, MingLiU;
+	font-size:0.8125em;
+	color:#fcfcfa;
+	text-decoration:none;
+	float:left;
+}*/
+#main #Law-Container #Law-Content #title{
+	width:810px;
+	height:28px;
+	background:url(/images/icon_title.gif) no-repeat 0px 14px;
+	margin:0px 0px 0px 38px;
+	padding:24px 4px 0px 66px;
+	font-family:Arial, Helvetica, sans-serif, Microsoft JhengHei;
+	font-size:1em;
+	font-weight:bold;
+	color:#333;
+	line-height:20px;
+	display:block;
+}
+#main #Law-Container #Law-Content #title .memo ul{
+	float:left;
+}
+#main #Law-Container #Law-Content #title .memo li{
+	clear:both;
+	padding:3px 0;
+}
+#main #Law-Container #Law-Content #title .title-word{
+	float:left;
+}
+
+#main #Law-Container #Law-Content #title .title-memo{
+	float:left;
+	font-weight:normal;
+	margin-left:30px;
+	padding:0px 8px 0px 0px;
+	font-size:0.8125em;
+	font-family:Arial, Helvetica, sans-serif, MingLiU; 
+	background:url(/images/title-memo-right.gif) no-repeat right top;
+	height:19px;
+	text-indent:0.4em;
+}
+
+#main #Law-Container #Law-Content #title .title-memo-bg{
+	width:17px;
+	background:url(/images/title-memo-left.gif) no-repeat left top;
+	height:19px;
+	float:left;
+}
+#main #Law-Container #Law-Content #title .title-memo .highlight{
+	color:#F00;
+}
+
+/* -- 法規動態分類項目 -- */
+#title .sub-menu{
+	width:550px;
+	height:21px;
+	margin:0px;
+	padding:0px;
+	font-family:Arial, Helvetica, sans-serif, Microsoft JhengHei;
+	font-size:0.8125em;
+	+font-weight:normal;
+	color:#514f4f;
+	float:left;
+	position:relative;
+}
+
+#title .sub-menu ul {
+	width:100%;
+	line-height:21px;
+	list-style-image:none;
+	list-style-position:outside;
+	list-style-type:none;
+	padding:0px 0px 0px 0px;
+	margin:0px 0px 0px 50px;
+}
+#title .sub-menu ul li{
+	line-height:21px;
+	margin:0px 5px 0px 0px;
+	padding:0px;
+	display:block;
+	background:url(/images/subMenubg_left.jpg) no-repeat top left;
+	float:left;
+}
+#title .sub-menu ul li span{
+	display:block;
+	padding:0px 13px 0px 22px;
+	background:url(/images/subMenubg_right.jpg) no-repeat top right;
+	float:left;
+}
+#title .sub-menu ul li a{
+	color:#406978;
+	text-decoration:none;
+	cursor:pointer;	
+	
+}
+#title .sub-menu ul li a:hover{
+	color:#ff0000;
+	cursor:pointer;	
+}
+.current{color:#ff0000 !important;}
+
+/* -- 加入虛擬內容 -- */
+#clear{
+	clear: both;
+}
+
+/* -- clearfix 解決div撐開問題 -- */
+.clearfix:after {content: ".";display: block;height: 0;clear: both;visibility: hidden;}
+.clearfix {display: inline-block;} 
+* html .clearfix {height: 1%;}
+
+/* --  底部 -- */
+#footer{
+	background:#FFF;
+	margin:0px;
+	padding:15px;
+	font-family:Arial, Helvetica, sans-serif, MingLiU;
+	font-size:0.8125em;
+	color:#696969;
+	text-align:center;
+	line-height:1.6em;
+	letter-spacing:1pt;
+}

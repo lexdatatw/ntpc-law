@@ -1,0 +1,433 @@
+﻿/* CSS Document */
+
+.worddisaplay {
+	font-family: MingLiU;
+	word-wrap: break-word;
+	/*width:580px;*/
+	display: block;
+	overflow: auto;
+	margin:0 auto;
+	padding:5px 2px;
+}
+hr {border:none; background-color:#c7dbe1; height:1px; margin:1em auto;}
+.fileZone {display: block; padding:5px 2px;}
+.memoZone {
+	display: block;
+	color: #E00;
+	padding: 10px;
+	text-align: center;
+	font-weight:bold;
+	letter-spacing:1pt;
+}
+.btnZone {
+	display:block;
+	padding: 20px;
+	text-align:center;
+}
+.content {width:87%; margin:0 auto;}
+.content2 {width:70%; margin:0 auto;}
+
+/* -- 法規體系 -- */
+.leveltitle {
+	color:#8a5f00;
+	font-size:1.25em;
+	font-weight:bold;
+	padding:0px 12px;
+	margin:10px auto;
+	border-radius:6px;
+	border:#d8d0bb 1px solid;
+	background: rgb(255,255,253);
+background: -moz-linear-gradient(top, rgba(255,255,253,1) 0%, rgba(255,255,253,1) 16%, rgba(237,236,218,1) 32%, rgba(237,235,220,1) 100%);
+background: -webkit-linear-gradient(top, rgba(255,255,253,1) 0%,rgba(255,255,253,1) 16%,rgba(237,236,218,1) 32%,rgba(237,235,220,1) 100%);
+background: linear-gradient(to bottom, rgba(255,255,253,1) 0%,rgba(255,255,253,1) 16%,rgba(237,236,218,1) 32%,rgba(237,235,220,1) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#fffffd', endColorstr='#edebdc',GradientType=0 );
+	box-shadow: inset 0px 0px 6px 3px #E3D9BE;
+-webkit-box-shadow: inset 0px 0px 6px 3px #E3D9BE;
+-moz-box-shadow: inset 0px 0px 6px 3px #E3D9BE;
+-o-box-shadow: inset 0px 0px 6px 3px #E3D9BE;
+	position:relative;
+}
+	.leveltitle .levelinfo {
+		/*background: url(../images/point.png) no-repeat 0 10px;*/
+		padding-left: 15px;
+		line-height: 32px;
+		font-size: 1rem;
+		color: #bd0000;
+		letter-spacing: .5em;
+		position: absolute;
+		top: 0;
+		right: 0;
+		text-decoration: none;
+	}
+		.leveltitle .levelinfo:before {
+			position: absolute;
+			content: "";
+			width: auto;
+			height: auto;
+			border-style: solid;
+			border-color: transparent transparent transparent #bd0000;
+			border-width: 6px 8px;
+			top: 9px;
+			left: 0px;
+			z-index: 1;
+		}
+
+.level,
+.level-2{
+	width:100%;
+	display:flex;
+	flex-wrap: wrap;
+}
+.level li,
+.level-2 li{
+	background:url(../images/Arrow.gif) no-repeat 5px 8px;
+	padding-left:18px;
+	margin-bottom:4px;
+	white-space:nowrap;
+}
+.level li{width: calc((100% - 0px)/6);}
+.level-2 li {width: calc((100% - 0px)/2);}
+
+/* -- 法規位階 -- */
+.fclass{
+	margin:2em auto;
+	text-align:center;
+	width:100%;
+}
+.fclass li{
+	display:inline-block;
+	white-space:nowrap;
+	/*font-family:"微軟正黑體";*/
+	font-size:1.1875em;
+	font-weight:bold;
+	text-shadow: rgb(255, 255, 255) 0px 2px 2px;
+	margin:10px;
+	border-radius:6px;
+	border:#8acff8 1px solid;
+	background: rgb(255,255,255);
+background: -moz-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(242,254,250,1) 24%, rgba(124,224,248,1) 100%);
+background: -webkit-linear-gradient(top, rgba(255,255,255,1) 0%,rgba(242,254,250,1) 24%,rgba(124,224,248,1) 100%);
+background: linear-gradient(to bottom, rgba(255,255,255,1) 0%,rgba(242,254,250,1) 24%,rgba(124,224,248,1) 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#7ce0f8',GradientType=0 );
+}
+.fclass li a{
+	color:#0e5ee7;
+	display:block;
+	padding:4px 40px;
+}
+.fclass li a:hover{
+	color: #E00;
+	text-decoration:none;
+}
+/* -- 相關網站 -- */
+.link{
+	display:flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+.link li{
+	position:relative;
+	width:50%;
+	padding:20px 0;
+	background:url(../images/point_01.jpg) repeat-x left bottom;
+}
+.link li:nth-child(odd) {padding-left:110px;}
+.link li:nth-child(even) {padding-left:45px;}
+.link li:nth-child(odd):before{
+	position:absolute;
+	top:0;
+	left:0;
+	display:block;
+	content:"";
+	width:59px;
+	height:51px;
+	background: url(../images/booklink.jpg) no-repeat 0 0;
+}
+.link li:nth-child(odd):after, .link li:nth-child(even):after{
+	position:absolute;
+	top:25px;
+	display:block;
+	content:"";
+	width:13px;
+	height:13px;
+	background: url(../images/point_05.gif) no-repeat 0 0;
+}
+.link li:nth-child(odd):after {left:95px;}
+.link li:nth-child(even):after {left:30px;}
+.qryTAB{padding:3px;}
+
+.my_buttom{
+	color: #fff;
+	background-color: #40647c;
+	border: 1px solid #335368;
+	margin: 2px auto;
+	font-weight:bold;
+}
+.my_buttom:hover{
+	color: #fff;
+	background-color: #335368;
+}
+.my_buttom2{
+	color: #E6007A;
+	margin: 2px;
+}
+/* -- 查詢結果-子選單 -- */
+.search-menu{
+	margin:12px auto;
+	text-align:center;
+}
+.search-menu > .my_buttom {
+	font-size:0.9375em;
+	color:#424242;
+	background-color:#ffe178;
+	border:1px solid #ee943a;
+}
+.search-menu a:hover{text-decoration:none;}
+	.search-menu .ch00,
+	.law-menu a {
+		display: inline-block;
+		font-size: 0.875em;
+		padding: 3px 8px;
+		margin: 3px 2px;
+		border: #999 1px solid;
+		border-radius: 2px;
+		background-color: #fff;
+		color: #555;
+		text-decoration: none;
+		font-weight: bold;
+	}
+.law-menu .btn-a{background-color:#fbedd4; color:#000;}
+
+/* -- 最新動態(法規草案)列表 表格 -- */
+TABLE IMG, .edit-title IMG{margin:-4px 4px 0 0;}
+TABLE.tab-News{
+	width:100%;
+	border-collapse:collapse;
+	margin: 0 auto;
+}
+TABLE.tab-News thead {
+	border:#426780 1px solid;
+	border-right-width:2px;
+	border-left-width:2px;
+	background: #426780;
+background: -moz-linear-gradient(top, #a1b3c0 2%, #a1b3c0 3%, #58798f 3%, #58798f 7%, #4d7087 40%, #40647c 55%, #426780 100%);
+background: -webkit-linear-gradient(top, #a1b3c0 2%,#a1b3c0 3%,#58798f 3%,#58798f 7%,#4d7087 40%,#40647c 55%,#426780 100%);
+background: linear-gradient(to bottom, #a1b3c0 2%,#a1b3c0 3%,#58798f 3%,#58798f 7%,#4d7087 40%,#40647c 55%,#426780 100%);
+filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a1b3c0', endColorstr='#40647c',GradientType=0 );
+}
+TABLE.tab-News thead tr {
+	line-height:1em;
+}
+TABLE.tab-News th{
+	color:#FFF;
+	font-weight:normal;
+	white-space:nowrap;
+	text-align:center;
+	padding:7px 6px;
+}
+TABLE.tab-News tbody TR:HOVER{background:#fffae0;}
+TABLE.tab-News td{padding:8px 5px; line-height:140%; border-bottom:#e1e1e1 1px solid;}
+TABLE.tab-News .date{/*color:#de7118;*/color:#CD3F00;}
+TABLE.tab-News .no{text-align:center;}
+TABLE.tab-News .th-memo{float:left; padding-left:4%;}
+TABLE.tab-News .col-flie {width:4%; margin-right:0;}
+TABLE.tab-News .col-title {width:96%;}
+/* -- 最新動態(法規草案)內容 -- */
+.edit-title .col-th,
+.edit-title .col-td {
+	padding:2px;
+	line-height:140%;
+	color:#002F8F;
+	font-weight:bold;
+}
+.edit-title .col-th {width:12%;}
+.edit-title .col-td {width:88%;}
+
+/* -- 法規內容 表格 -- */
+TABLE.tab-edit{
+	width:100%;
+	border-collapse:collapse;
+	margin: 0 auto;
+}
+TABLE.tab-edit th, TABLE.tab-edit td {
+	padding:2px;
+	vertical-align:top;
+	line-height:140%;
+}
+TABLE.tab-edit th {width:6em; text-align:right; white-space:nowrap; color:#002F8F;}
+TABLE.my-table{ 
+	width:100%;
+	border-collapse:collapse;
+	margin: 0 auto;
+}
+TABLE.my-table th,
+TABLE.my-table td,
+.c-flawdoc .col-th,
+.c-flawdoc .col-td {
+	padding:3px;
+	vertical-align:top;
+}
+.c-flawdoc tr.sub-title {font-weight:bold; background-color:#efefef;}
+TABLE.my-table th {width:6em; text-align:right; white-space:nowrap;}
+TABLE.tab-law-s .col-th {width:5em; text-align:left; white-space:nowrap; padding-right:1em; padding-left:1em;}
+/*TABLE.my-table tr.history {background-color:#ffe898;}*/
+TABLE.tab-law .ch01 {padding:5px 0; color:#0066FF;}
+TABLE.tab-law .col-th {padding-left:4em; width:20%; white-space:nowrap;}
+TABLE.tab-law .col-td {width:80%;}
+TABLE.tab-law01 .col-th,
+.c-flawdoc .col-th {padding-left:1em; width:13%; white-space:nowrap;}
+TABLE.tab-law01 .col-td,
+.c-flawdoc .col-td {width:87%;}
+.c-flawdoc .row {margin-right:0; margin-left:0;}
+TABLE.tab-flaw {font-family:MingLiU;}
+TABLE.tab-flaw td{line-height:160%; padding:1px 3px; padding-bottom:.5em;}
+TABLE.tab-flaw .row {margin-right:0; margin-left:0;}
+TABLE.tab-flaw .f-no {flex-wrap: nowrap;}
+TABLE.tab-flaw .col-th {width:5em; text-align:right; white-space:nowrap;}
+TABLE.tab-flaw .col-td {width:auto;}
+TABLE.tab-ex {font-family:MingLiU;}
+TABLE.tab-ex th {font-weight:normal;}
+TABLE.tab-ex .m-td {padding-left:.8em;}
+.tab-nodata {padding:10px 8px;}
+.lawname{color:#0000ff;}
+
+/* -- 列表 表格 -- */
+.list-title {
+	text-align:left;
+	font-family:"微軟正黑體";
+	font-weight:bold;
+	background-color:#ffe898;
+	/*padding:4px 8px;*/
+	padding:4px 13px;
+	margin:3px 0;
+	border-radius:5px;
+}
+.list-title02 {
+	font-family: "微軟正黑體";
+	font-weight: bold;
+	color: #c24e00;
+	padding: 8px 4px;
+}
+.list-title span,
+.list-title02 span {margin-left:2em;}
+/*查詢結果*/
+TABLE.tab-list{
+	width:100%;
+	border-collapse:collapse;
+	margin: 0 auto;
+}
+TABLE.tab-list td{
+	padding:4px;
+	line-height:150%;
+	vertical-align:top;
+}
+/*綜合查詢結果*/
+TABLE.tab-list2{
+	width:100%;
+	border-collapse:collapse;
+	margin: 0 auto;
+	letter-spacing:0.1pt;
+}
+TABLE.tab-list2 td{
+	padding:2px 5px;
+	line-height:140%;
+	vertical-align:top;
+}
+
+/* -- 查詢 表格 -- */
+TABLE.tab-qry{
+	width:100%;
+	border-collapse:collapse;
+	margin: 0 auto;
+}
+TABLE.tab-qry th,
+TABLE.tab-qry td {
+	vertical-align:top;
+}
+TABLE.tab-qry th{
+	font-weight:normal;
+	text-align:right;
+	white-space:nowrap;
+	padding-top: calc(.375rem + 10px);
+	padding-right:6px;
+    padding-bottom: calc(.375rem + 10px);
+    line-height: 1.5;
+	/*background-color:#f8f8f8;*/
+}
+TABLE.tab-qry th .t1{margin-top:-6px;}
+TABLE.tab-qry td{
+	padding:10px;
+}
+TABLE.tab-qry .input-group-text {padding-top:0; padding-bottom:0;}
+TABLE.tab-qry .input-group-text .col-form-label {width:2rem; text-align:left;}
+.div-qry {}
+.div-qry .input-group-text {padding-top:0; padding-bottom:0;}
+.div-qry .input-group-text .col-form-label {width:5rem; text-align:right;}
+TABLE.tab-help {font-size:1em; font-family:Arial,"微軟正黑體";}
+TABLE.tab-help th, TABLE.tab-help td {padding:3px; vertical-align:top; font-weight:bold;}
+TABLE.tab-help th {width:6em; text-align:right; white-space:nowrap;}
+TABLE.tab-help td {letter-spacing:1pt;}
+TABLE.tab-help .bg01{color:#006600;}
+TABLE.tab-help .bg02{color:#660000;}
+
+/* -- 網站地圖 -- */
+.c-map p{margin-bottom:1rem;}
+.c-map .hotkey {border:none;}
+.c-map .sitemap {
+	border:#CCC 3px solid;
+	background-color:rgba(255, 246, 211, 0.8);
+}
+.c-map .col-tr {display:flex; align-items:center; border-bottom:#CCC 1px solid;}
+.c-map .col-tr:last-child { border-bottom:none;}
+.c-map .col-th {padding:10px 15px; width:9em; white-space:nowrap;}
+.c-map .col-td {padding:10px; width:100%; background-color:#fff;}
+.c-map .col-td li {
+	padding-left:18px;
+	background: url(../images/point_06.gif) no-repeat 0 5px;
+}
+
+/* -- 編章節格式 -- */
+.c-chapter{ line-height:150%; /*white-space:nowrap;*/ text-align:left; padding-left:6.2em;}
+
+/* -- 公布欄查詢列 -- */
+/*.F9 {font-family: MingLiU;}*/
+
+pre {
+	margin:0;
+	font-family:MingLiU;
+	font-size:1em;
+	line-height:160%;
+}
+
+/*表單*/
+.c-fname {width:61%;}
+/*.c-law {width:50%;}*/
+.c-ncom, .c-fchange, .c-su, .c-link {width:70%;}
+.c-fname .col-form-label {text-align:right; font-weight:bold; padding-right:.5em;}
+.c-ncom .form-check-label,
+.c-fchange .form-check-label{font-weight: bold;}
+.form-control,
+.custom-select,
+.input-group-text {
+	color:#000 !important;
+	border-color:#888;
+    border-radius: .2rem;
+}
+.input-group-text {
+	border-color:#888;
+	background-color:#f8f8f8;
+}
+.c-history {width:94.5%; margin:0 auto;}
+.c-history .h-title{
+	justify-content:space-between;
+	text-align:left;
+	font-family:"微軟正黑體";
+	font-weight:bold;
+	background-color:#ffe898;
+	margin:3px inherit;
+	border-radius:5px;
+}
+.c-history .h-title,
+.c-history .h-content{padding:4px 8px;}
+
+

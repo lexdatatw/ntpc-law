@@ -1,0 +1,2 @@
+﻿<%@ Control Language="C#" AutoEventWireup="true" CodeFile="printer.ascx.cs" Inherits="controls_printer" %>
+<asp:HyperLink ID="hlkPrint" runat="server" Target="_blank" rel="noopener noreferrer" title="另開新視窗"><img src="/images/print.png" alt="友善列印" /></asp:HyperLink>
